@@ -1,0 +1,245 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-04",
+  "title": "あります・います",
+  "duration_minutes": 9,
+  "summary": "练习「あります」和「います」的区别，以及相关助词的使用。",
+  "explanation": "「あります」用于无生命的事物（如物品、植物、抽象概念），「います」用于有生命的人或动物。存在句的基本结构是「场所に 物/人 が あります/います」。",
+  "grammar_points": [
+    {
+      "id": "arimasu-existence",
+      "name": "あります",
+      "explanation": "表示无生命事物的存在。句型：场所に 物 が あります。否定形：ありません。"
+    },
+    {
+      "id": "imasu-existence",
+      "name": "います",
+      "explanation": "表示有生命的人或动物的存在。句型：场所に 人/动物 が います。否定形：いません。"
+    },
+    {
+      "id": "nara",
+      "name": "なら",
+      "explanation": "提示话题或已知条件，后项多表示建议、判断、要求等。接续：名词/普通形＋なら。"
+    },
+    {
+      "id": "tara",
+      "name": "たら",
+      "explanation": "表示假定条件或动作的先后顺序。接续：动词/形容词た形＋ら。后项可以是任何内容。"
+    },
+    {
+      "id": "toha-ie",
+      "name": "とはいえ",
+      "explanation": "表示“虽说……但是……”。承认前项事实，后项提出与预想不同的实际情况，后项多为消极、有限或需要补充说明的内容。接续：动词/イ形容词普通形＋とはいえ、ナ形容词词干＋とはいえ、名词＋とはいえ。"
+    },
+    {
+      "id": "to-iedomo",
+      "name": "といえども",
+      "explanation": "表示“即便是……也……”，语气比「とはいえ」更正式、更书面。常与「どんなに」「いかに」等呼应，后项多为否定或与预期相反的内容。接续：动词/イ形容词普通形＋といえども、ナ形容词词干＋といえども、名词＋といえども。"
+    },
+    {
+      "id": "wo",
+      "name": "を",
+      "explanation": "提示他动词的直接宾语，如「本を読む」；也可表示移动经过的场所，如「公園を散歩する」；还可表示起点或离开的场所，如「家を出る」。"
+    },
+    {
+      "id": "ni",
+      "name": "に",
+      "explanation": "表示存在的位置（「部屋にいる」）、动作发生的时间点（「7時に起きる」）、动作的方向或目的地（「学校に行く」）、以及动作的接受者（「友達にあげる」）。"
+    }
+  ],
+  "review_points": [
+    "nara",
+    "tara",
+    "toha-ie",
+    "to-iedomo",
+    "wo",
+    "ni"
+  ],
+  "examples": [
+    {
+      "jp": "机{つくえ}の上{うえ}に 本{ほん}が あります。",
+      "zh": "桌子上有书。"
+    },
+    {
+      "jp": "公園{こうえん}に 子{こ}どもが います。",
+      "zh": "公园里有孩子。"
+    },
+    {
+      "jp": "冷蔵庫{れいぞうこ}に 食{た}べ物{もの}が ありません。",
+      "zh": "冰箱里没有食物。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "grammar_points": [
+        "arimasu-existence",
+        "imasu-existence"
+      ],
+      "prompt": "选择正确的选项填空：房间里有猫。",
+      "jp": "部屋{へや}（　） 猫{ねこ}が います。",
+      "options": [
+        "に",
+        "で",
+        "を",
+        "が"
+      ],
+      "answer": 0,
+      "explanation": "「に」表示存在的位置，猫是生物，所以用「います」。",
+      "correction": "「で」表示动作进行的场所，不用于存在句；「を」表示宾语，这里猫不是宾语；「が」是主语标记，不能表示位置。"
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "grammar_points": [
+        "arimasu-existence",
+        "imasu-existence"
+      ],
+      "prompt": "选择正确的选项填空：桌上有铅笔。",
+      "jp": "机{つくえ}の上{うえ}に 鉛筆{えんぴつ}（　） あります。",
+      "options": [
+        "が",
+        "を",
+        "に",
+        "で"
+      ],
+      "answer": 0,
+      "explanation": "「が」表示存在的主体，铅笔是无生命物，用「あります」。",
+      "correction": "「を」表示宾语，不用于存在句；「に」表示位置，但这里位置已由「机の上に」表示；「で」表示动作场所，不适用。"
+    },
+    {
+      "id": "q3",
+      "type": "fill_blank",
+      "grammar_points": [
+        "arimasu-existence",
+        "imasu-existence"
+      ],
+      "prompt": "填空：公园里有狗。",
+      "jp": "公園{こうえん}に 犬{いぬ}（　） います。",
+      "answer": "が",
+      "accepted_answers": [
+        "が"
+      ],
+      "explanation": "「が」表示存在的主体，狗是生物，用「います」。",
+      "correction": "误用「を」或「に」等。"
+    },
+    {
+      "id": "q4",
+      "type": "rewrite",
+      "grammar_points": [
+        "arimasu-existence",
+        "imasu-existence"
+      ],
+      "prompt": "改写句子：否定形式。",
+      "source": "部屋{へや}に 猫{ねこ}が います。",
+      "answer": "部屋{へや}に 猫{ねこ}が いません。",
+      "accepted_answers": [
+        "部屋に猫がいません。"
+      ],
+      "explanation": "「います」的否定形是「いません」。",
+      "correction": "误用「ありません」则用于无生命物，猫是生物。"
+    }
+  ],
+  "review_exercises": [
+    {
+      "id": "r-nara",
+      "type": "fill_blank",
+      "grammar_points": [
+        "nara"
+      ],
+      "prompt": "填空：如果去京都的话，推荐寺庙。",
+      "jp": "京都{きょうと}（　） お寺{てら}が おすすめです。",
+      "answer": "なら",
+      "accepted_answers": [
+        "なら"
+      ],
+      "explanation": "「なら」提示话题，后项是建议。",
+      "correction": "误用「たら」则强调假定条件，但这里后项是建议，用「なら」更自然。"
+    },
+    {
+      "id": "r-tara",
+      "type": "multiple_choice",
+      "grammar_points": [
+        "tara"
+      ],
+      "prompt": "选择正确的选项填空：到了车站的话，请打电话。",
+      "jp": "駅{えき}に （　） 電話{でんわ}を してください。",
+      "options": [
+        "着{つ}いたら",
+        "着{つ}くなら",
+        "着{つ}けば",
+        "着{つ}くと"
+      ],
+      "answer": 0,
+      "explanation": "「たら」表示假定条件，后项是请求。",
+      "correction": "「なら」后项多为建议或判断；「ば」和「と」后项不能是请求。"
+    },
+    {
+      "id": "r-toha-ie",
+      "type": "fill_blank",
+      "grammar_points": [
+        "toha-ie"
+      ],
+      "prompt": "填空：虽说很忙，但还有时间。",
+      "jp": "忙{いそが}しい（　） まだ 時間{じかん}は あります。",
+      "answer": "とはいえ",
+      "accepted_answers": [
+        "とはいえ"
+      ],
+      "explanation": "「とはいえ」表示“虽说……但是……”，后项提出实际情况。",
+      "correction": "误用「といえども」语气过于正式，且后项常为否定。"
+    },
+    {
+      "id": "r-to-iedomo",
+      "type": "multiple_choice",
+      "grammar_points": [
+        "to-iedomo"
+      ],
+      "prompt": "选择正确的选项填空：即便是神也有烦恼。",
+      "jp": "神{かみ}（　） 悩{なや}みが ある。",
+      "options": [
+        "といえども",
+        "とはいえ",
+        "なら",
+        "たら"
+      ],
+      "answer": 0,
+      "explanation": "「といえども」表示“即便是……也……”，语气正式。",
+      "correction": "「とはいえ」表示“虽说……但是……”，不用于“即便是”的强调。"
+    },
+    {
+      "id": "r-wo",
+      "type": "fill_blank",
+      "grammar_points": [
+        "wo"
+      ],
+      "prompt": "填空：在公园散步。",
+      "jp": "公園{こうえん}（　） 散歩{さんぽ}します。",
+      "answer": "を",
+      "accepted_answers": [
+        "を"
+      ],
+      "explanation": "「を」表示移动经过的场所。",
+      "correction": "误用「に」或「で」：散步不是存在或动作场所。"
+    },
+    {
+      "id": "r-ni",
+      "type": "multiple_choice",
+      "grammar_points": [
+        "ni"
+      ],
+      "prompt": "选择正确的选项填空：7点起床。",
+      "jp": "7時{じ}（　） 起{お}きます。",
+      "options": [
+        "に",
+        "で",
+        "を",
+        "が"
+      ],
+      "answer": 0,
+      "explanation": "「に」表示动作发生的时间点。",
+      "correction": "「で」表示动作场所或手段；「を」表示宾语；「が」表示主语。"
+    }
+  ]
+}
