@@ -1,0 +1,236 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-19",
+  "title": "は・が",
+  "duration_minutes": 9,
+  "summary": "通过对比「は」和「が」的基本用法，练习主题、主语、对比等场景，并复习六个中高级语法点。",
+  "explanation": "「は」提示主题，常表示已知信息或对比；「が」提示主语，常表示新信息或焦点。疑问词作主语时用「が」，回答也用「が」。",
+  "grammar_points": [
+    {
+      "id": "wa",
+      "name": "は",
+      "explanation": "提示主题，表示“关于……”，常与已知信息、对比有关。也可在否定句中表示对比。"
+    },
+    {
+      "id": "ga",
+      "name": "が",
+      "explanation": "提示主语，表示动作主体或状态主体，常引入新信息或焦点。疑问词作主语时用「が」。"
+    },
+    {
+      "id": "wake-dewa-nai",
+      "name": "わけではない",
+      "explanation": "接在动词、形容词、名词修饰形之后，表示“并非……”，否定从上下文或常识推出的结论，并非全面否定。"
+    },
+    {
+      "id": "toha-kagiranai",
+      "name": "とは限らない",
+      "explanation": "接在动词、形容词、名词之后，表示“不一定……”，否定普遍性、必然性。常与「必ずしも」「いつも」呼应。"
+    },
+    {
+      "id": "youni-purpose",
+      "name": "ように",
+      "explanation": "表示目的或希望达成的状态，接在非意志动词（如「見える」「聞こえる」「わかる」）或可能形之后，也可接「ない形」表示“为了不……”。"
+    },
+    {
+      "id": "tameni-purpose",
+      "name": "ために",
+      "explanation": "表示目的，接在意志动词基本形或名词＋の之后，前后项动作主体通常一致。"
+    },
+    {
+      "id": "teiru",
+      "name": "ている",
+      "explanation": "表示动作正在进行或动作完成后留下的结果状态。接续：动词て形＋いる。他动词ている常表进行，自动词ている常表结果状态。"
+    },
+    {
+      "id": "tearu",
+      "name": "てある",
+      "explanation": "表示人为动作产生的结果状态存续，强调有意为之。接续：他动词て形＋ある。主语多为物，常以「～が～てある」形式出现。"
+    }
+  ],
+  "review_points": [
+    "wake-dewa-nai",
+    "toha-kagiranai",
+    "youni-purpose",
+    "tameni-purpose",
+    "teiru",
+    "tearu"
+  ],
+  "examples": [
+    {
+      "jp": "私{わたし}は学生{がくせい}です。",
+      "zh": "我是学生。"
+    },
+    {
+      "jp": "誰{だれ}が来{き}ましたか。",
+      "zh": "谁来了？"
+    },
+    {
+      "jp": "この本{ほん}は面白{おもしろ}いですが、あの本{ほん}はあまり面白{おもしろ}くないです。",
+      "zh": "这本书有趣，但那本书不太有趣。"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "grammar_points": [
+        "wa"
+      ],
+      "prompt": "选择正确的助词。",
+      "jp": "私{わたし}（　）学生{がくせい}です。",
+      "options": [
+        "は",
+        "が"
+      ],
+      "answer": 0,
+      "explanation": "「は」提示主题，表示“我是学生”，是介绍自己的常用说法。",
+      "correction": "「が」在这里也可以表示中立叙述，但自我介绍时「私は学生です」更自然。"
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "grammar_points": [
+        "ga"
+      ],
+      "prompt": "选择正确的助词。",
+      "jp": "田中{たなか}さん（　）来{き}ました。",
+      "options": [
+        "は",
+        "が"
+      ],
+      "answer": 1,
+      "explanation": "「が」提示主语，表示新信息“田中来了”。",
+      "correction": "「は」提示主题，常用于已知信息或对比，这里语境是新信息，用「が」更自然。"
+    },
+    {
+      "id": "q3",
+      "type": "fill_blank",
+      "grammar_points": [
+        "wa",
+        "ga"
+      ],
+      "prompt": "填入合适的助词。",
+      "jp": "誰{だれ}（　）来{き}ましたか。",
+      "answer": "が",
+      "accepted_answers": [
+        "が"
+      ],
+      "explanation": "疑问词作主语时用「が」。",
+      "correction": "「は」不能用于疑问词作主语的疑问句。"
+    },
+    {
+      "id": "q4",
+      "type": "rewrite",
+      "grammar_points": [
+        "wa",
+        "ga"
+      ],
+      "prompt": "将句子改写为强调“谁来了”的疑问句。",
+      "source": "山田{やまだ}さんが来{き}ました。",
+      "answer": "誰{だれ}が来{き}ましたか。",
+      "accepted_answers": [
+        "誰が来ましたか。",
+        "だれが来ましたか。"
+      ],
+      "explanation": "将“山田”替换为疑问词“谁”，疑问词作主语时用「が」。",
+      "correction": "不能写成「誰は来ましたか」，疑问词作主语必须用「が」。"
+    }
+  ],
+  "review_exercises": [
+    {
+      "id": "r-wake-dewa-nai",
+      "type": "fill_blank",
+      "grammar_points": [
+        "wake-dewa-nai"
+      ],
+      "prompt": "填入合适的表达。",
+      "jp": "甘{あま}いものが嫌{きら}いな（　）ありません。",
+      "answer": "わけでは",
+      "accepted_answers": [
+        "わけでは",
+        "わけではありません"
+      ],
+      "explanation": "「わけではない」表示“并非……”，这里表示“并不是讨厌甜食”。",
+      "correction": "不能填「とは限らない」，因为「とは限らない」表示“不一定”，不符合语境。"
+    },
+    {
+      "id": "r-toha-kagiranai",
+      "type": "multiple_choice",
+      "grammar_points": [
+        "toha-kagiranai"
+      ],
+      "prompt": "选择正确的表达。",
+      "jp": "高{たか}いものが必{かなら}ずしもいい（　）。",
+      "options": [
+        "わけではない",
+        "とは限{かぎ}らない"
+      ],
+      "answer": 1,
+      "explanation": "「とは限らない」表示“不一定”，与「必ずしも」呼应。",
+      "correction": "「わけではない」表示“并非……”，不能与「必ずしも」直接呼应。"
+    },
+    {
+      "id": "r-youni-purpose",
+      "type": "fill_blank",
+      "grammar_points": [
+        "youni-purpose"
+      ],
+      "prompt": "填入合适的表达。",
+      "jp": "後{うし}ろの席{せき}の人{ひと}にも聞{き}こえる（　）、大{おお}きな声{こえ}で話{はな}してください。",
+      "answer": "ように",
+      "accepted_answers": [
+        "ように"
+      ],
+      "explanation": "「ように」表示目的，接在非意志动词「聞こえる」之后，表示“为了能让后面的人听到”。",
+      "correction": "「ために」不能接在「聞こえる」这样的非意志动词之后表示目的。"
+    },
+    {
+      "id": "r-tameni-purpose",
+      "type": "multiple_choice",
+      "grammar_points": [
+        "tameni-purpose"
+      ],
+      "prompt": "选择正确的表达。",
+      "jp": "留学{りゅうがく}する（　）、貯金{ちょきん}しています。",
+      "options": [
+        "ために",
+        "ように"
+      ],
+      "answer": 0,
+      "explanation": "「ために」表示目的，接在意志动词「留学する」之后。",
+      "correction": "「ように」接在非意志动词或可能形之后，这里「留学する」是意志动词，用「ために」更自然。"
+    },
+    {
+      "id": "r-teiru",
+      "type": "fill_blank",
+      "grammar_points": [
+        "teiru"
+      ],
+      "prompt": "填入合适的表达。",
+      "jp": "今{いま}、雨{あめ}が降{ふ}って（　）。",
+      "answer": "います",
+      "accepted_answers": [
+        "います",
+        "いる"
+      ],
+      "explanation": "「降っている」表示动作正在进行，这里表示“正在下雨”。",
+      "correction": "「てある」用于他动词，表示人为动作的结果状态，不能用于「降る」这样的自动词。"
+    },
+    {
+      "id": "r-tearu",
+      "type": "multiple_choice",
+      "grammar_points": [
+        "tearu"
+      ],
+      "prompt": "选择正确的表达。",
+      "jp": "窓{まど}が開{あ}けて（　）。",
+      "options": [
+        "いる",
+        "ある"
+      ],
+      "answer": 1,
+      "explanation": "「開けてある」表示人为打开窗户后，结果状态存续。",
+      "correction": "「開けている」表示正在打开的动作或结果状态，但「てある」更强调有意为之的结果状态。"
+    }
+  ]
+}
